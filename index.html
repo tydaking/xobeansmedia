@@ -1,149 +1,243 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>XO Beans Media | Mina King</title>
-<meta name="description" content="XO Beans Media – Content creation, brand partnerships, and behind-the-scenes EV fleet operations with Mina King.">
-<style>
-  :root {
-    --bg: #faf7f5;
-    --text: #2d2a26;
-    --accent: #e8a598;
-    --accent2: #7eb8a2;
-    --card: #ffffff;
-    --muted: #6b6560;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
-  a { color: var(--accent2); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .container { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
-  header {
-    background: var(--card);
-    border-bottom: 1px solid #eee;
-    position: sticky; top: 0; z-index: 50;
-  }
-  nav {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1rem 0;
-  }
-  .logo { font-weight: 700; font-size: 1.35rem; letter-spacing: -0.02em; }
-  .logo span { color: var(--accent); }
-  .nav-links { display: flex; gap: 1.5rem; font-size: 0.95rem; }
-  .nav-links a { color: var(--text); }
-  .hero {
-    padding: 4.5rem 0 3.5rem;
-    text-align: center;
-  }
-  .hero h1 {
-    font-size: clamp(2.2rem, 5vw, 3.2rem);
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    margin-bottom: 0.75rem;
-  }
-  .hero p {
-    font-size: 1.15rem;
-    color: var(--muted);
-    max-width: 540px;
-    margin: 0 auto 1.75rem;
-  }
-  .btn {
-    display: inline-block;
-    background: var(--text);
-    color: white;
-    padding: 0.85rem 1.6rem;
-    border-radius: 999px;
-    font-weight: 600;
-    transition: transform 0.15s, background 0.15s;
-  }
-  .btn:hover { background: #1a1816; transform: translateY(-1px); text-decoration: none; }
-  .btn-outline {
-    background: transparent;
-    border: 2px solid var(--text);
-    color: var(--text);
-    margin-left: 0.75rem;
-  }
-  .btn-outline:hover { background: var(--text); color: white; }
-  section { padding: 3.5rem 0; }
-  h2 {
-    font-size: 1.75rem;
-    margin-bottom: 1.25rem;
-    letter-spacing: -0.02em;
-  }
-  .card {
-    background: var(--card);
-    border-radius: 16px;
-    padding: 1.75rem;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
-    margin-bottom: 1.25rem;
-  }
-  .grid { display: grid; gap: 1.25rem; }
-  @media (min-width: 640px) {
-    .grid-2 { grid-template-columns: 1fr 1fr; }
-    .grid-3 { grid-template-columns: repeat(3, 1fr); }
-  }
-  .portfolio-item {
-    aspect-ratio: 9/16;
-    background: #f0ebe7;
-    border-radius: 12px;
-    display: flex; align-items: center; justify-content: center;
-    color: var(--muted);
-    font-size: 0.9rem;
-    text-align: center;
-    padding: 1rem;
-  }
-  .rates li { margin-bottom: 0.5rem; }
-  form label { display: block; margin-bottom: 0.35rem; font-weight: 500; font-size: 0.9rem; }
-  form input, form textarea {
-    width: 100%;
-    padding: 0.75rem 1rem;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    margin-bottom: 1rem;
-    font: inherit;
-  }
-  form button {
-    background: var(--accent2);
-    color: white;
-    border: none;
-    padding: 0.9rem 1.8rem;
-    border-radius: 999px;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  form button:hover { opacity: 0.9; }
-  .fleet {
-    background: linear-gradient(135deg, #e8f5f0, #faf7f5);
-    border-radius: 20px;
-    padding: 2.5rem;
-  }
-  footer {
-    text-align: center;
-    padding: 2.5rem 0;
-    color: var(--muted);
-    font-size: 0.9rem;
-    border-top: 1px solid #eee;
-  }
-  .socials { display: flex; gap: 1.25rem; justify-content: center; margin-bottom: 1rem; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XO Beans Media | Mina King</title>
+  <meta name="description" content="XO Beans Media – Content creation, brand collaborations, and behind-the-scenes of the Royal Ridez EV fleet with Mina King.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --card: #1a1a1a;
+      --text: #f5f5f5;
+      --muted: #a3a3a3;
+      --accent: #e11d48;
+      --accent-soft: #fda4af;
+      --border: #2a2a2a;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* Header */
+    header {
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(15,15,15,0.92);
+      backdrop-filter: blur(12px);
+      z-index: 50;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 1.75rem; font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent-soft); }
+
+    /* Hero */
+    .hero {
+      padding: 5rem 0 4rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+    .hero .tagline {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 2rem;
+    }
+    .hero-cta {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.85rem 1.6rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+    .btn-primary:hover { background: #be123c; transform: translateY(-1px); }
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent-soft); }
+
+    /* Sections */
+    section { padding: 4.5rem 0; }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      max-width: 520px;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+    .about-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      padding: 2rem;
+    }
+    .about-card h3 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+    .about-card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Portfolio */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .video-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .video-card:hover { transform: translateY(-4px); }
+    .video-thumb {
+      aspect-ratio: 9/16;
+      background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .video-info { padding: 1rem 1.15rem; }
+    .video-info h4 { font-size: 0.95rem; margin-bottom: 0.25rem; }
+    .video-info p { font-size: 0.8rem; color: var(--muted); }
+
+    /* Media Kit */
+    .kit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .kit-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+    }
+    .kit-item h4 { margin-bottom: 0.5rem; }
+    .kit-item p { color: var(--muted); font-size: 0.9rem; }
+
+    /* Rates */
+    .rates {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      margin-top: 1.5rem;
+    }
+    .rate-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    .rate-row:last-child { border-bottom: none; }
+    .rate-row span:last-child { color: var(--accent-soft); font-weight: 600; }
+
+    /* Collaborate */
+    .collab-box {
+      background: linear-gradient(145deg, #1a1a1a, #151515);
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      padding: 2.5rem;
+      text-align: center;
+    }
+    .collab-box h2 { font-family: 'Playfair Display', serif; font-size: 1.9rem; margin-bottom: 0.75rem; }
+    .collab-box p { color: var(--muted); margin-bottom: 1.75rem; max-width: 420px; margin-left: auto; margin-right: auto; }
+
+    /* Fleet promo */
+    .fleet {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+    .fleet-text { flex: 1; min-width: 260px; }
+    .fleet-text h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+    .fleet-text p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .footer-links { display: flex; gap: 1.5rem; justify-content: center; margin-bottom: 1rem; }
+    .footer-links a:hover { color: var(--accent-soft); }
+  </style>
 </head>
 <body>
   <header>
-    <div class="container">
-      <nav>
-        <div class="logo">XO <span>Beans</span> Media</div>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#portfolio">Work</a>
-          <a href="#rates">Rates</a>
-          <a href="#contact">Collab</a>
-        </div>
+    <div class="container nav">
+      <div class="logo">XO <span>Beans</span> Media</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#rates">Rates</a>
+        <a href="#collab">Collaborate</a>
       </nav>
     </div>
   </header>
@@ -151,84 +245,99 @@
   <section class="hero">
     <div class="container">
       <h1>XO Beans Media</h1>
-      <p>Content creation • Brand partnerships • Behind-the-scenes with the family EV fleet</p>
-      <a href="#contact" class="btn">Work with me</a>
-      <a href="https://www.tiktok.com/@xoxobeansss" target="_blank" class="btn btn-outline">@xoxobeansss</a>
+      <p class="tagline">Lifestyle content, brand collaborations, and authentic behind-the-scenes of a family EV fleet — by Mina King.</p>
+      <div class="hero-cta">
+        <a href="https://www.tiktok.com/@xoxobeansss" target="_blank" class="btn btn-primary">Watch on TikTok</a>
+        <a href="#collab" class="btn btn-outline">Work With Me</a>
+      </div>
     </div>
   </section>
 
   <section id="about">
     <div class="container">
-      <h2>About Mina</h2>
-      <div class="card">
-        <p>Hi, I’m Mina — content creator, brand ambassador, and OSS for the family EV rental fleet (Royal Ridez). My videos mix GRWM, hauls, lifestyle, and real day-in-the-life moments supporting Tesla operations in Central Ohio.</p>
-        <p style="margin-top:1rem">When brands partner with me, they get authentic reach plus a natural connection to sustainable mobility. Let’s create something real together.</p>
+      <h2 class="section-title">About Mina</h2>
+      <p class="section-sub">Content creator • Brand ambassador • OSS for the family EV rental fleet</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>The Vibe</h3>
+          <p>GRWM, hauls, day-in-the-life, and real moments supporting the Royal Ridez Tesla fleet. Authentic content that performs with her audience.</p>
+        </div>
+        <div class="about-card">
+          <h3>Family Business Energy</h3>
+          <p>Mina is an On-Site Support specialist for Royal Ridez LLC. Her EV-focused task videos organically showcase premium electric vehicles while building her personal brand under the XO Beans Media trade name.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="portfolio">
     <div class="container">
-      <h2>Featured Work</h2>
-      <div class="grid grid-3">
-        <div class="portfolio-item">
-          <div>
-            <strong>EV Fleet OSS</strong><br>
-            “working for your dad” series<br>
-            <a href="https://www.tiktok.com/@xoxobeansss" target="_blank">View on TikTok →</a>
+      <h2 class="section-title">Featured Content</h2>
+      <p class="section-sub">A mix of lifestyle and fleet support videos that consistently drive engagement.</p>
+      <div class="portfolio-grid">
+        <div class="video-card">
+          <div class="video-thumb">TikTok Embed / Placeholder</div>
+          <div class="video-info">
+            <h4>Working for Dad (Tesla Model 3)</h4>
+            <p>OSS task video • High engagement</p>
           </div>
         </div>
-        <div class="portfolio-item">
-          <div>
-            <strong>Lifestyle & GRWM</strong><br>
-            Daily content that converts<br>
-            <a href="https://www.tiktok.com/@xoxobeansss" target="_blank">View on TikTok →</a>
+        <div class="video-card">
+          <div class="video-thumb">TikTok Embed / Placeholder</div>
+          <div class="video-info">
+            <h4>GRWM & Hauls</h4>
+            <p>Lifestyle content that converts</p>
           </div>
         </div>
-        <div class="portfolio-item">
-          <div>
-            <strong>Brand Collabs</strong><br>
-            Authentic ambassador work<br>
-            <a href="https://www.tiktok.com/@xoxobeansss" target="_blank">View on TikTok →</a>
+        <div class="video-card">
+          <div class="video-thumb">TikTok Embed / Placeholder</div>
+          <div class="video-info">
+            <h4>Fleet Behind the Scenes</h4>
+            <p>Authentic EV rental content</p>
           </div>
         </div>
       </div>
+      <p style="margin-top: 1.5rem; text-align: center; color: var(--muted); font-size: 0.9rem;">
+        Full portfolio available on request or via <a href="https://www.tiktok.com/@xoxobeansss" style="color: var(--accent-soft);">@xoxobeansss</a>
+      </p>
     </div>
   </section>
 
   <section id="rates">
     <div class="container">
-      <h2>Media Kit & Rates</h2>
-      <div class="card">
-        <p style="margin-bottom:1rem">Rates are flexible based on deliverables, usage rights, and exclusivity. Typical starting points:</p>
-        <ul class="rates" style="list-style:none; padding-left:0">
-          <li>• Dedicated TikTok video — starting at $XXX</li>
-          <li>• Story series / multi-post — custom package</li>
-          <li>• Long-term ambassadorship — monthly retainer</li>
-          <li>• Whitelist / paid usage rights — available</li>
-        </ul>
-        <p style="margin-top:1.25rem; color:var(--muted); font-size:0.95rem">Full media kit and current rate card available upon request. Just email me.</p>
+      <h2 class="section-title">Media Kit & Rates</h2>
+      <p class="section-sub">Transparent starting rates for brand partnerships. Custom packages available.</p>
+      <div class="kit-grid">
+        <div class="kit-item">
+          <h4>Audience</h4>
+          <p>Engaged lifestyle & young adult following with strong interest in fashion, beauty, and EV lifestyle content.</p>
+        </div>
+        <div class="kit-item">
+          <h4>Content Types</h4>
+          <p>TikTok, Instagram Reels, GRWM, product hauls, day-in-the-life, and fleet support videos.</p>
+        </div>
+        <div class="kit-item">
+          <h4>Turnaround</h4>
+          <p>Typically 5–10 days depending on complexity and current schedule.</p>
+        </div>
       </div>
+      <div class="rates">
+        <div class="rate-row"><span>TikTok / Reel (single)</span><span>Starting at $XXX</span></div>
+        <div class="rate-row"><span>Dedicated GRWM / Haul video</span><span>Starting at $XXX</span></div>
+        <div class="rate-row"><span>Multi-platform package</span><span>Custom quote</span></div>
+        <div class="rate-row"><span>Long-term ambassadorship</span><span>Monthly retainers available</span></div>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--muted);">Rates are starting points and subject to campaign scope, usage rights, and exclusivity. Full media kit available upon request.</p>
     </div>
   </section>
 
-  <section id="contact">
+  <section id="collab">
     <div class="container">
-      <h2>Let’s Collaborate</h2>
-      <div class="card">
-        <p style="margin-bottom:1.5rem">Brand partnerships, gifting, paid campaigns, or just want to chat about an idea? Reach out.</p>
-        <form action="mailto:admin@xobeansmedia.com" method="post" enctype="text/plain">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
-          <label for="brand">Brand / Company</label>
-          <input type="text" id="brand" name="brand">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-          <button type="submit">Send Inquiry</button>
-        </form>
-        <p style="margin-top:1.25rem; font-size:0.95rem">Or email directly: <a href="mailto:admin@xobeansmedia.com">admin@xobeansmedia.com</a></p>
+      <div class="collab-box">
+        <h2>Let’s Collaborate</h2>
+        <p>Brand deals, product seeding, ambassadorships, and custom content. Reach out with your brief or media kit request.</p>
+        <a href="mailto:admin@xobeansmedia.com?subject=Collaboration%20Inquiry%20-%20XO%20Beans%20Media" class="btn btn-primary">Email admin@xobeansmedia.com</a>
+        <p style="margin-top: 1.25rem; font-size: 0.85rem; color: var(--muted);">Or message via TikTok / Instagram</p>
       </div>
     </div>
   </section>
@@ -236,21 +345,24 @@
   <section>
     <div class="container">
       <div class="fleet">
-        <h2>Behind the Scenes with Royal Ridez</h2>
-        <p style="margin:1rem 0 1.5rem; max-width:560px">I support the family Tesla fleet operations as an OSS. My content often features real EV rental life in Westerville & Central Ohio — authentic, sustainable mobility in action.</p>
-        <a href="https://royalridezllc.com" target="_blank" class="btn">Explore Royal Ridez →</a>
+        <div class="fleet-text">
+          <h3>Behind the Scenes with Royal Ridez</h3>
+          <p>Mina is part of the family team supporting a premium Tesla rental fleet in Central Ohio. Many of her highest-performing videos feature real operations, detailing, and guest experiences with the vehicles.</p>
+          <a href="https://royalridezllc.com" target="_blank" class="btn btn-outline">Visit Royal Ridez</a>
+        </div>
       </div>
     </div>
   </section>
 
   <footer>
     <div class="container">
-      <div class="socials">
+      <div class="footer-links">
         <a href="https://www.tiktok.com/@xoxobeansss" target="_blank">TikTok</a>
-        <a href="https://linktr.ee/minaking" target="_blank">Linktree</a>
         <a href="mailto:admin@xobeansmedia.com">Email</a>
+        <a href="https://royalridezllc.com" target="_blank">Royal Ridez</a>
       </div>
-      <p>XO Beans Media is a trade name of Royal Ridez LLC<br>© 2026 · Westerville, Ohio</p>
+      <p>XO Beans Media is a trade name of Royal Ridez LLC · Westerville, Ohio</p>
+      <p style="margin-top: 0.5rem;">© 2026 XO Beans Media. All rights reserved.</p>
     </div>
   </footer>
 </body>
