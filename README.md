@@ -1,2 +1,5 @@
-# xobeansmedia
-XO Beans Media - Official brand hub for Mina King content, media kit, and collaborations under Royal Ridez LLC
+# XO Beans Media · Mina King
+
+Public media kit at **https://xobeansmedia.com**
+
+Independent of KFH OSS / kfh-dispatch. This repo is GitHub Pages only.
